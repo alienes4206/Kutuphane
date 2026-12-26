@@ -4,7 +4,7 @@ Girilen 5 kitap numarasını kaydeden ve en son kaydettiği kitap numaralarını
 
 //////////v1.1//////////
 
-Girilen 5 kitap numarasını döngüyle ve diziyle kaydeden ve en son kaydettiği kitap numaralarını yazdıran program
+Girilen 5 kitap ismini numarasını döngüyle ve diziyle kaydeden ve en son kaydettiği kitap numaralarını yazdıran program
 
 //////////v1.2//////////
 
