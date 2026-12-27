@@ -1,5 +1,5 @@
 // Ali Enes Karpuzcu
-// Kütüphane programı v1.1
+// Girilen 5 kitabın ismini kaydeden en son yazdıran program
 
 #include <stdio.h>
 
