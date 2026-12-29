@@ -1,23 +1,24 @@
-//////////v1.0//////////
+//////////v1.0////////// ++
 
 Girilen 5 kitap numarasını kaydeden ve en son kaydettiği kitap numaralarını yazdıran program
 
-//////////v1.1//////////
+//////////v1.1////////// ++
 
 Girilen 5 kitap ismini numarasını döngüyle ve diziyle kaydeden ve en son kaydettiği kitap numaralarını yazdıran program
 
-//////////v1.2//////////
+//////////v1.2////////// ++
 
 Girilen 5 kitabın ismini döngüyle ve diziyle  kaydeden ve en son kaydettiği kitap isimlerini yazdıran program
 
-//////////v1.3//////////
+//////////v1.3////////// ++
 
 Diziler kullanılarak Girilen 5 kitabın numarasını ismini yazarını kaydeden ve en son yazdıran program
 
-//////////v1.4//////////
+///////////v1.4/////////// ++
 
+Kullanıcı tarafından istenilen kadar kitabın numarasını, ismini ve yazarını kaydeden ve en son yazdıran program
 
-//////////v1.5//////////
+//////////v1.5////////// ++
 
 
 //////////v1.6//////////
