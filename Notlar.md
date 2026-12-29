@@ -20,6 +20,8 @@ Kullanıcı tarafından istenilen kadar kitabın numarasını, ismini ve yazarı
 
 //////////v1.5////////// ++
 
+Kütüphane menüsü üzerinden kitap ekleyen ve çıkışta kaydedilen kitapları yazdıran program
+
 
 //////////v1.6//////////
 
