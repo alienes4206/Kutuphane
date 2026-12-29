@@ -25,8 +25,12 @@ Kütüphane menüsü üzerinden kitap ekleyen ve çıkışta kaydedilen kitaplar
 
 //////////v1.6//////////
 
+Menü üzerinden kitap ekleyen ve listeleyen program
+
 
 //////////v1.7//////////
+
+Menü üzerinden kitap ekleyen, listeleyen ve numara, isim veya yazara göre arama yapan program
 
 
 //////////v1.8//////////
