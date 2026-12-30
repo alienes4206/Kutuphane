@@ -38,5 +38,6 @@ Menü üzerinden kitap ekleyen, listeleyen ve numara, isim veya yazara göre ara
 Menü üzerinden kitap ekleyen, listeleyen, arama yapan ve silen program
 
 //////////v1.9//////////
- Menü üzerinden kitap ekleyen, listeleyen, arama yapan, silen ve ödünç veren program
+
+Menü üzerinden kitap ekleyen, listeleyen, arama yapan, silen ve ödünç veren program
 
