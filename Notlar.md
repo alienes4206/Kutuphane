@@ -23,18 +23,20 @@ Kullanıcı tarafından istenilen kadar kitabın numarasını, ismini ve yazarı
 Kütüphane menüsü üzerinden kitap ekleyen ve çıkışta kaydedilen kitapları yazdıran program
 
 
-//////////v1.6//////////
+//////////v1.6////////// ++
 
-Menü üzerinden kitap ekleyen ve listeleyen program
+Menü üzerinden kitap ekleyen ve listeleyen program 
 
 
-//////////v1.7//////////
+//////////v1.7////////// ++
 
 Menü üzerinden kitap ekleyen, listeleyen ve numara, isim veya yazara göre arama yapan program
 
 
 //////////v1.8//////////
 
+Menü üzerinden kitap ekleyen, listeleyen, arama yapan ve silen program
 
 //////////v1.9//////////
+ Menü üzerinden kitap ekleyen, listeleyen, arama yapan, silen ve ödünç veren program
 
